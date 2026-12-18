@@ -19,7 +19,7 @@ include(FetchContent)
 message(STATUS "Requested version ${reflectcpp_FIND_VERSION}")
 
 # --- Load custom dependency paths from file ---
-set(DEPS_FILE "${CMAKE_SOURCE_DIR}/cmake/dependencies.cmake")
+set(DEPS_FILE "${CMAKE_CURRENT_LIST_DIR}/dependencies.cmake")
 if(EXISTS "${DEPS_FILE}")
   message(STATUS "Loading dependency paths from: ${DEPS_FILE}")
   include("${DEPS_FILE}")

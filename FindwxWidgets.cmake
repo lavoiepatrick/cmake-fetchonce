@@ -19,7 +19,7 @@ if(wxWidgets_FIND_VERSION VERSION_GREATER_EQUAL "3.2")
     fetch_and_prepare_package(wxWidgets ${wxWidgets_FIND_VERSION}
         URL "https://github.com/wxWidgets/wxWidgets/releases/download/v${wxWidgets_FIND_VERSION}/wxWidgets-${wxWidgets_FIND_VERSION}.tar.bz2"
         USER_HINT ${wxWidgets_USER_HINT}
-        PATCH_FILE "${CMAKE_SOURCE_DIR}/cmake/patches/wxwidgets.patch"
+        PATCH_FILE "${CMAKE_CURRENT_LIST_DIR}/patches/wxwidgets.patch"
         COMPONENTS ${wxWidgets_FIND_COMPONENTS}
         OPTIONS 
             "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"

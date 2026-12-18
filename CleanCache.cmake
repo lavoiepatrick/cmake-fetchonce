@@ -4,10 +4,10 @@
 
 # Usage: cmake -P CleanCache.cmake [-DPACKAGE=name] [-DVERSION=ver] [-DCOMPILER=id] [-DDRY_RUN=ON]
 #
-# cmake -P cmake/CleanCache.cmake
-# cmake -DPACKAGE=boost -P cmake/CleanCache.cmake
-# cmake -DPACKAGE=fmt -DVERSION=9.1.0 -P cmake/CleanCache.cmake
-# cmake -DPACKAGE=fmt -DDRY_RUN=ON -P cmake/CleanCache.cmake
+# cmake -P cmake-fetchonce/CleanCache.cmake
+# cmake -DPACKAGE=boost -P cmake-fetchonce/CleanCache.cmake
+# cmake -DPACKAGE=fmt -DVERSION=9.1.0 -P cmake-fetchonce/CleanCache.cmake
+# cmake -DPACKAGE=fmt -DDRY_RUN=ON -P cmake-fetchonce/CleanCache.cmake
 
 # Setup the Cache Root (Mirroring fetch_and_prepare_package logic)
 if(NOT GLOBAL_DEPS_CACHE)

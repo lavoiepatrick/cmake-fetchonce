@@ -2,6 +2,8 @@
 # Copyright (c) 2026 Patrick Lavoie
 # https://github.com/lavoiepatrick/cmake-fetchonce
 
+set(_FETCHONCE_DIR "${CMAKE_CURRENT_LIST_DIR}")
+
 # This assumes your FindModule supports the toggle
 # fetch_and_prepare_package(fmt 10.1.1 URL ... FORCE_REBUILD)
 
@@ -300,11 +302,11 @@ function(fetch_and_prepare_package NAME VERSION)
 
     set(PATCH_HASH "")
     if(NOT ARG_PATCH_FILE)
-        if(EXISTS "${CMAKE_SOURCE_DIR}/cmake/patches/${NAME}.${VERSION}.patch")
-            set(ARG_PATCH_FILE "${CMAKE_SOURCE_DIR}/cmake/patches/${NAME}.${VERSION}.patch")
+        if(EXISTS "${_FETCHONCE_DIR}/patches/${NAME}.${VERSION}.patch")
+            set(ARG_PATCH_FILE "${_FETCHONCE_DIR}/patches/${NAME}.${VERSION}.patch")
             message( STATUS "[${NAME}]: Using patch file for version: ${ARG_PATCH_FILE}")
-        elseif(EXISTS "${CMAKE_SOURCE_DIR}/cmake/patches/${NAME}.patch")
-            set(ARG_PATCH_FILE "${CMAKE_SOURCE_DIR}/cmake/patches/${NAME}.patch")
+        elseif(EXISTS "${_FETCHONCE_DIR}/patches/${NAME}.patch")
+            set(ARG_PATCH_FILE "${_FETCHONCE_DIR}/patches/${NAME}.patch")
             message( STATUS "[${NAME}]: Using generic patch file: ${ARG_PATCH_FILE}")
         endif()
     endif()

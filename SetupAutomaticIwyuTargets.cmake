@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Patrick Lavoie
 # https://github.com/lavoiepatrick/cmake-fetchonce
 
-include(${CMAKE_SOURCE_DIR}/cmake/GetAllTargets.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/GetAllTargets.cmake)
 
 #
 # Automatically discovers all executable/library targets and creates
