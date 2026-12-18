@@ -15,7 +15,7 @@ Reusable CMake helpers and `Find*.cmake` modules that **fetch, build, and cache*
 Add the directory to `CMAKE_MODULE_PATH` in your project's `CMakeLists.txt`:
 
 ```cmake
-list(PREPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+list(PREPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake-fetchonce")
 
 find_package(Boost 1.90.0 REQUIRED)
 find_package(Catch2 3.7.1 REQUIRED)
